@@ -1,0 +1,9 @@
+uuid: 11324cd6-14f4-428b-9ec3-bafb3d51bbaa
+langcode: en
+status: true
+dependencies: {  }
+name: 'Research Area'
+vid: research_area
+description: null
+weight: 0
+new_revision: false
