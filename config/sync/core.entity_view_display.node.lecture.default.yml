@@ -1,0 +1,62 @@
+uuid: 3895efea-0ca3-4458-9e6f-58305dfd187e
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.node.lecture.field_date
+    - field.field.node.lecture.field_speaker
+    - field.field.node.lecture.field_summary
+    - field.field.node.lecture.field_video_link
+    - node.type.lecture
+  module:
+    - datetime
+    - link
+    - user
+id: node.lecture.default
+targetEntityType: node
+bundle: lecture
+mode: default
+content:
+  field_date:
+    type: datetime_default
+    label: above
+    settings:
+      timezone_override: ''
+      format_type: medium
+    third_party_settings: {  }
+    weight: 101
+    region: content
+  field_speaker:
+    type: string
+    label: above
+    settings:
+      link_to_entity: false
+      link_rel: canonical
+    third_party_settings: {  }
+    weight: 103
+    region: content
+  field_summary:
+    type: basic_string
+    label: above
+    settings: {  }
+    third_party_settings: {  }
+    weight: 102
+    region: content
+  field_video_link:
+    type: link
+    label: above
+    settings:
+      trim_length: 80
+      url_only: false
+      url_plain: false
+      rel: ''
+      target: ''
+    third_party_settings: {  }
+    weight: 104
+    region: content
+  links:
+    settings: {  }
+    third_party_settings: {  }
+    weight: 100
+    region: content
+hidden: {  }

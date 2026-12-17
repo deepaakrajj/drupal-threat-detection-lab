@@ -1,0 +1,18 @@
+uuid: c672d49c-0df5-4b06-bb1a-65f9111c8d87
+langcode: en
+status: true
+dependencies:
+  module:
+    - menu_ui
+third_party_settings:
+  menu_ui:
+    available_menus:
+      - main
+    parent: 'main:'
+name: Lecture
+type: lecture
+description: 'A talk hosted by the center.'
+help: null
+new_revision: true
+preview_mode: 1
+display_submitted: false

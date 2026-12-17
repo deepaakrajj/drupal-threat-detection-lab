@@ -1,0 +1,21 @@
+uuid: 6d2005b5-ec30-42ca-b080-41322252bc1d
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_date
+    - node.type.update
+  module:
+    - datetime
+id: node.update.field_date
+field_name: field_date
+entity_type: node
+bundle: update
+label: Date
+description: ''
+required: true
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: datetime

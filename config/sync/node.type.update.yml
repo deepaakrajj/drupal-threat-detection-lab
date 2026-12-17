@@ -1,0 +1,18 @@
+uuid: 65e63e69-b3e8-4544-9d94-4121d1e65a17
+langcode: en
+status: true
+dependencies:
+  module:
+    - menu_ui
+third_party_settings:
+  menu_ui:
+    available_menus:
+      - main
+    parent: 'main:'
+name: Update
+type: update
+description: 'A news item from the center.'
+help: null
+new_revision: true
+preview_mode: 1
+display_submitted: false

@@ -1,0 +1,19 @@
+uuid: fb714104-d262-4286-9355-0c5347f715ed
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_speaker
+    - node.type.lecture
+id: node.lecture.field_speaker
+field_name: field_speaker
+entity_type: node
+bundle: lecture
+label: Speaker
+description: ''
+required: true
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string
