@@ -1,0 +1,25 @@
+# Installed by Composer
+/vendor/
+/web/core/
+/web/modules/contrib/
+/web/themes/contrib/
+/web/profiles/contrib/
+/web/libraries/
+
+# Uploaded files
+/web/sites/*/files/
+/web/sites/*/private/
+/private/
+
+# Local settings and secrets
+/web/sites/*/settings.ddev.php
+/web/sites/*/settings.local.php
+.env
+.env.*
+*.pem
+*.key
+
+# Database dumps
+*.sql
+*.sql.gz
+*.sql.zip
