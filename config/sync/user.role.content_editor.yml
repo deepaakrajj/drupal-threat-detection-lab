@@ -2,9 +2,15 @@ uuid: aa8b7198-0763-491f-9480-141e1a4021ef
 langcode: en
 status: true
 dependencies:
+  config:
+    - filter.format.basic_html
+    - node.type.lecture
+    - node.type.person
+    - node.type.update
   module:
     - contextual
     - file
+    - filter
     - navigation
     - node
     - path
@@ -16,15 +22,26 @@ label: 'Content editor'
 weight: 2
 is_admin: false
 permissions:
-  - 'access administration pages'
   - 'access content overview'
   - 'access contextual links'
   - 'access files overview'
   - 'access navigation'
-  - 'administer url aliases'
+  - 'create lecture content'
+  - 'create person content'
+  - 'create update content'
   - 'create url aliases'
   - 'delete own files'
+  - 'delete own lecture content'
+  - 'delete own person content'
+  - 'delete own update content'
+  - 'edit any lecture content'
+  - 'edit any person content'
+  - 'edit any update content'
   - 'revert all revisions'
+  - 'use text format basic_html'
   - 'view all revisions'
+  - 'view lecture revisions'
   - 'view own unpublished content'
+  - 'view person revisions'
   - 'view the administration theme'
+  - 'view update revisions'
