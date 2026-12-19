@@ -1,0 +1,22 @@
+uuid: b390eb66-7e65-44e7-bebf-100a5812a9c7
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_body
+    - node.type.person
+  module:
+    - text
+id: node.person.field_body
+field_name: field_body
+entity_type: node
+bundle: person
+label: Body
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  allowed_formats: {  }
+field_type: text_long

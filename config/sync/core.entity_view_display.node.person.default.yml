@@ -3,6 +3,7 @@ langcode: en
 status: true
 dependencies:
   config:
+    - field.field.node.person.field_body
     - field.field.node.person.field_institution
     - field.field.node.person.field_photo
     - field.field.node.person.field_research_area
@@ -10,12 +11,20 @@ dependencies:
     - node.type.person
   module:
     - image
+    - text
     - user
 id: node.person.default
 targetEntityType: node
 bundle: person
 mode: default
 content:
+  field_body:
+    type: text_default
+    label: hidden
+    settings: {  }
+    third_party_settings: {  }
+    weight: 103
+    region: content
   field_institution:
     type: string
     label: above

@@ -3,6 +3,7 @@ langcode: en
 status: true
 dependencies:
   config:
+    - field.field.node.person.field_body
     - field.field.node.person.field_institution
     - field.field.node.person.field_photo
     - field.field.node.person.field_research_area
@@ -12,6 +13,7 @@ dependencies:
   module:
     - image
     - path
+    - text
 id: node.person.default
 targetEntityType: node
 bundle: person
@@ -22,6 +24,14 @@ content:
     weight: 10
     region: content
     settings: {  }
+    third_party_settings: {  }
+  field_body:
+    type: text_textarea
+    weight: 123
+    region: content
+    settings:
+      rows: 5
+      placeholder: ''
     third_party_settings: {  }
   field_institution:
     type: string_textfield
@@ -40,14 +50,10 @@ content:
       preview_image_style: thumbnail
     third_party_settings: {  }
   field_research_area:
-    type: entity_reference_autocomplete
+    type: options_select
     weight: 125
     region: content
-    settings:
-      match_operator: CONTAINS
-      match_limit: 10
-      size: 60
-      placeholder: ''
+    settings: {  }
     third_party_settings: {  }
   field_role:
     type: string_textfield
