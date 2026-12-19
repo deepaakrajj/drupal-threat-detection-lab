@@ -1,0 +1,18 @@
+uuid: 9d8976ec-bfe0-4ff2-b67c-3e21491f2298
+langcode: en
+status: true
+dependencies:
+  module:
+    - menu_ui
+third_party_settings:
+  menu_ui:
+    available_menus:
+      - main
+    parent: 'main:'
+name: Page
+type: page
+description: 'A basic page, such as Home or Contact.'
+help: null
+new_revision: true
+preview_mode: 1
+display_submitted: false
