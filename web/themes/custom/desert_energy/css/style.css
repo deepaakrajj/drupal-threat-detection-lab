@@ -667,3 +667,6 @@ a.cite { color: var(--de-accent) !important; font-size: 0.8em; text-decoration: 
 .panel--solar .panel__bg { background-image: image-set(url(../images/solar.webp) type("image/webp"), url(../images/solar.jpg) type("image/jpeg")); }
 .panel--storage .panel__bg { background-image: image-set(url(../images/storage.webp) type("image/webp"), url(../images/storage.jpg) type("image/jpeg")); }
 .panel--policy .panel__bg { background-image: image-set(url(../images/policy.webp) type("image/webp"), url(../images/policy.jpg) type("image/jpeg")); }
+
+/* Inline source names */
+.cite-src { color: var(--de-muted); font-size: 0.85em; white-space: nowrap; }

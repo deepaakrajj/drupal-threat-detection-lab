@@ -105,3 +105,19 @@ foreach (['Electrolysis', 'Hydrogen Storage', 'Solar Integration'] as $name) {
   $t->save();
   echo "Markers removed: $name\n";
 }
+
+// Multi-source pages: show short source names instead of numbers.
+$labels = ['[1]' => '(DOE, 2021)', '[2]' => '(IEA, 2026)', '[3]' => '(CRS, 2026)'];
+$swap = function ($html) use ($labels) {
+  foreach ($labels as $num => $label) {
+    $html = str_replace('<a class="cite" href="#sources">' . $num . '</a>', '<span class="cite-src">' . $label . '</span>', $html);
+  }
+  return $html;
+};
+$t = $storage->loadByProperties(['name' => 'Policy and Economics']);
+if ($t) { $t = reset($t); $t->set('description', ['value' => $swap($t->get('description')->value), 'format' => 'full_html'])->save(); echo "Source names: Policy and Economics\n"; }
+$path = \Drupal::service('path_alias.manager')->getPathByAlias('/research');
+if (preg_match('#^/node/(\d+)$#', $path, $m) && ($n = \Drupal\node\Entity\Node::load($m[1]))) {
+  $n->set('field_body', ['value' => $swap($n->get('field_body')->value), 'format' => 'full_html'])->save();
+  echo "Source names: Research overview\n";
+}
