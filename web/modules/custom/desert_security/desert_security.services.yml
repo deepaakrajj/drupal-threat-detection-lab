@@ -1,0 +1,6 @@
+services:
+  desert_security.headers:
+    class: Drupal\desert_security\EventSubscriber\SecurityHeadersSubscriber
+    arguments: ['@router.admin_context']
+    tags:
+      - { name: event_subscriber }

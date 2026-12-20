@@ -1,0 +1,5 @@
+name: Desert Security
+type: module
+description: 'Adds security response headers (CSP, Permissions-Policy, COOP, COEP, CORP, Referrer-Policy, HSTS).'
+core_version_requirement: ^11
+package: Custom
