@@ -171,7 +171,7 @@ display:
       exposed_form:
         type: basic
         options:
-          submit_button: Apply
+          submit_button: Search
           reset_button: false
           reset_button_label: Reset
           exposed_sorts_label: 'Sort by'
@@ -185,7 +185,14 @@ display:
       cache:
         type: tag
         options: {  }
-      empty: {  }
+      empty:
+        area_text_custom:
+          id: area_text_custom
+          table: views
+          field: area_text_custom
+          plugin_id: text_custom
+          empty: true
+          content: 'No pages matched your search. Try a different word.'
       sorts:
         created:
           id: created
@@ -224,7 +231,7 @@ display:
           group_type: group
           admin_label: ''
           plugin_id: combine
-          operator: word
+          operator: allwords
           value: ''
           group: 1
           exposed: true
@@ -236,7 +243,7 @@ display:
             operator: combine_op
             operator_limit_selection: false
             operator_list: {  }
-            identifier: combine
+            identifier: keys
             required: false
             remember: false
             multiple: false
@@ -255,7 +262,9 @@ display:
             default_group: All
             default_group_multiple: {  }
             group_items: {  }
-          fields: {  }
+          fields:
+            title: title
+            field_body: field_body
       style:
         type: default
       row:
