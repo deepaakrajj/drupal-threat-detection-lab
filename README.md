@@ -81,6 +81,7 @@ The script installs Drupal, imports the exported configuration, creates all cont
 | [Research brief (PDF)](docs/hydrogen-brief.pdf) | 2-page brief on clean hydrogen |
 | [45V credit calculator](docs/hydrogen-cost-table.xlsx) | Workbook with credit tiers and a formula-based calculator |
 | [Changelog](CHANGELOG.md) | Maintenance log, including the Dec 20 update check and content audit |
+| [Task board](https://github.com/users/deepaakrajj/projects/2) | GitHub Projects board with priorities and status ([screenshot](docs/screenshots/task-board.jpg)) |
 
 ## Notes for editors
 
