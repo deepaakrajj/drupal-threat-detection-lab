@@ -1,0 +1,65 @@
+Unable to find image 'ghcr.io/puppeteer/puppeteer:latest' locally
+latest: Pulling from puppeteer/puppeteer
+9bab93d346cd: Pulling fs layer
+572a2edb350f: Pulling fs layer
+d6c30932f8d3: Pulling fs layer
+6a1551695d05: Pulling fs layer
+f1974d56a135: Pulling fs layer
+0e4f6f2d9a1f: Pulling fs layer
+4f4fb700ef54: Pulling fs layer
+bd9132924954: Pulling fs layer
+a385899d2e23: Pulling fs layer
+20dc58c884b4: Pulling fs layer
+338554e9113f: Pulling fs layer
+69245854ad58: Pulling fs layer
+44ae4094fcd4: Pulling fs layer
+762daa2befef: Pulling fs layer
+4f4fb700ef54: Already exists
+6a1551695d05: Download complete
+f1974d56a135: Download complete
+0e4f6f2d9a1f: Download complete
+572a2edb350f: Download complete
+44ae4094fcd4: Download complete
+a385899d2e23: Download complete
+769eb77b57a9: Download complete
+338554e9113f: Download complete
+9bab93d346cd: Download complete
+20dc58c884b4: Download complete
+bd9132924954: Download complete
+762daa2befef: Download complete
+69245854ad58: Download complete
+69245854ad58: Pull complete
+338554e9113f: Pull complete
+d6c30932f8d3: Download complete
+d6c30932f8d3: Pull complete
+6a1551695d05: Pull complete
+9bab93d346cd: Pull complete
+4f4fb700ef54: Pull complete
+f1974d56a135: Pull complete
+0e4f6f2d9a1f: Pull complete
+44ae4094fcd4: Pull complete
+a385899d2e23: Pull complete
+bd9132924954: Pull complete
+20dc58c884b4: Pull complete
+572a2edb350f: Pull complete
+762daa2befef: Pull complete
+Digest: sha256:a17db30d6972c4bfb849c04a6be562f0695cf8d907fe4e5e848bc768236020a4
+Status: Downloaded newer image for ghcr.io/puppeteer/puppeteer:latest
+/                          console errors: 1  CSP violations: 0
+    The Cross-Origin-Opener-Policy header has been ignored, because the URL's origin was untrustworthy. It was defined either in the final response or a redirect. P
+/research                  console errors: 1  CSP violations: 0
+    The Cross-Origin-Opener-Policy header has been ignored, because the URL's origin was untrustworthy. It was defined either in the final response or a redirect. P
+/research/electrolysis     console errors: 1  CSP violations: 0
+    The Cross-Origin-Opener-Policy header has been ignored, because the URL's origin was untrustworthy. It was defined either in the final response or a redirect. P
+/people                    console errors: 1  CSP violations: 0
+    The Cross-Origin-Opener-Policy header has been ignored, because the URL's origin was untrustworthy. It was defined either in the final response or a redirect. P
+/updates                   console errors: 1  CSP violations: 0
+    The Cross-Origin-Opener-Policy header has been ignored, because the URL's origin was untrustworthy. It was defined either in the final response or a redirect. P
+/lectures                  console errors: 1  CSP violations: 0
+    The Cross-Origin-Opener-Policy header has been ignored, because the URL's origin was untrustworthy. It was defined either in the final response or a redirect. P
+/search?keys=hydrogen      console errors: 1  CSP violations: 0
+    The Cross-Origin-Opener-Policy header has been ignored, because the URL's origin was untrustworthy. It was defined either in the final response or a redirect. P
+/contact                   console errors: 1  CSP violations: 0
+    The Cross-Origin-Opener-Policy header has been ignored, because the URL's origin was untrustworthy. It was defined either in the final response or a redirect. P
+CSP violations total: 0
+Editor save test: PASS
