@@ -618,3 +618,6 @@ a.cite { color: var(--de-accent) !important; font-size: 0.8em; text-decoration: 
   text-transform: uppercase; letter-spacing: 0.01em; font-weight: 700;
 }
 .view-taxonomy-term .view-header { color: var(--de-text); }
+
+/* Olivero adds a thick black left border to the footer on desktop (social bar column). Remove it. */
+.site-footer { border-inline-start: 0 !important; border-left-width: 0 !important; }
