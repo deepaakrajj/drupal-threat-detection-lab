@@ -670,3 +670,6 @@ a.cite { color: var(--de-accent) !important; font-size: 0.8em; text-decoration: 
 
 /* Inline source names */
 .cite-src { color: var(--de-muted); font-size: 0.85em; white-space: nowrap; }
+
+/* Lecture with no recording yet */
+.recording-note { color: var(--de-muted); margin-top: 1.5rem; }

@@ -45,3 +45,19 @@ function desert_energy_page_attachments(array &$attachments) {
     ];
   }
 }
+
+/**
+ * Implements hook_preprocess_node().
+ *
+ * On full lecture pages with no video link, say so instead of showing nothing.
+ */
+function desert_energy_preprocess_node(array &$variables) {
+  $node = $variables['node'];
+  if ($node->bundle() === 'lecture' && $variables['view_mode'] === 'full'
+    && $node->hasField('field_video_link') && $node->get('field_video_link')->isEmpty()) {
+    $variables['content']['recording_note'] = [
+      '#markup' => '<p class="recording-note"><strong>Recording:</strong> not available yet.</p>',
+      '#weight' => 100,
+    ];
+  }
+}
