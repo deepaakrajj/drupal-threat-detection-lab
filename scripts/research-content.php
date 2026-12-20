@@ -92,3 +92,16 @@ if (preg_match('#^/node/(\d+)$#', $path, $m) && ($n = Node::load($m[1]))) {
 } else {
   echo "WARNING: /research page not found\n";
 }
+
+// Single-source pages: drop per-line markers, say it once in the note.
+foreach (['Electrolysis', 'Hydrogen Storage', 'Solar Integration'] as $name) {
+  $t = $storage->loadByProperties(['name' => $name]);
+  if (!$t) { continue; }
+  $t = reset($t);
+  $html = $t->get('description')->value;
+  $html = str_replace(' <a class="cite" href="#sources">[1]</a>', '', $html);
+  $html = str_replace('come from the public sources listed below', 'come from the public source listed below', $html);
+  $t->set('description', ['value' => $html, 'format' => 'full_html']);
+  $t->save();
+  echo "Markers removed: $name\n";
+}
