@@ -23,7 +23,7 @@ The site is built, redesigned, documented, and maintained on Drupal 11.5. Editor
 | Security | ZAP scan before and after, security headers module, dependency patch, secrets scan, backup/restore test (`docs/security-review.md`) |
 | Maintenance | Dec 20: update check, content audit, fix, and changelog (`CHANGELOG.md`) |
 | Rebuild | `scripts/install.sh` rebuilds config and content from a fresh clone |
-| Version control | 53 commits on GitHub |
+| Version control | 63 commits on GitHub |
 
 ## Resolved since the last report
 

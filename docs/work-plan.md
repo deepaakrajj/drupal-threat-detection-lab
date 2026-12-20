@@ -27,18 +27,18 @@ Fictional center. Practice project. Not affiliated with ASU.
 | 2 | Set up Git and public repo | G4 | High | Dec 16 | Done |
 | 3 | Create task board | All | Low | Dec 16 | Done |
 | 4 | Write work plan | All | High | Dec 17 | Done |
-| 5 | Build content types: Person, Update, Lecture | R2, R3, G2 | High | Dec 19 | To do |
-| 6 | Build listings with Views | R2, R3, G1 | High | Dec 19 | To do |
-| 7 | Create pages, menu and content | R1, R2, R3, G1 | High | Dec 20 | To do |
-| 8 | Write hydrogen brief and plain-English page | R1 | High | Dec 22 | To do |
-| 9 | Test and fix accessibility | G3 | High | Dec 23 | To do |
-| 10 | Check all content and log results | G1 | Medium | Dec 23 | To do |
-| 11 | Write editor guide | G2 | High | Dec 24 | To do |
-| 12 | Self-test the editor guide | G2 | Medium | Dec 26 | To do |
-| 13 | Maintenance round | R3 | Medium | Dec 27 | To do |
-| 14 | Write site status report | All | Low | Dec 27 | To do |
-| 15 | Export config and test a fresh clone | G4 | Medium | Dec 27 | To do |
-| 16 | Write README | G4 | High | Dec 28 | To do |
+| 5 | Build content types: Person, Update, Lecture | R2, R3, G2 | High | Dec 19 | Done |
+| 6 | Build listings with Views | R2, R3, G1 | High | Dec 19 | Done |
+| 7 | Create pages, menu and content | R1, R2, R3, G1 | High | Dec 20 | Done |
+| 8 | Write hydrogen brief and plain-English page | R1 | High | Dec 22 | Done |
+| 9 | Test and fix accessibility | G3 | High | Dec 23 | Done |
+| 10 | Check all content and log results | G1 | Medium | Dec 23 | Done |
+| 11 | Write editor guide | G2 | High | Dec 24 | Done |
+| 12 | Self-test the editor guide | G2 | Medium | Dec 26 | Done |
+| 13 | Maintenance round | R3 | Medium | Dec 27 | Done |
+| 14 | Write site status report | All | Low | Dec 27 | Done |
+| 15 | Export config and test a fresh clone | G4 | Medium | Dec 27 | Done |
+| 16 | Write README | G4 | High | Dec 28 | Done |
 
 ## Risks
 
