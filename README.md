@@ -1,5 +1,7 @@
 # Desert Clean Energy Research Center
 
+> **Security lab.** This repo extends [research-center-site](https://github.com/deepaakrajj/research-center-site) (the original Drupal build) with security monitoring, detection rules, CI security scans, and a threat model. The original repo is unchanged.
+
 A Drupal 11 website for a **fictional** clean-hydrogen research center, built as a practice project.
 **Not affiliated with Arizona State University or any real research center.** The people and the center are invented; the research background comes from public sources cited on each page.
 
