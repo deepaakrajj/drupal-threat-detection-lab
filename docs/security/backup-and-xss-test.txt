@@ -1,0 +1,24 @@
+Backup/restore and XSS tests, December 19, 2026 23:02
+
+=== 1. Back up database and uploaded files ===
+Wrote database dump from project 'research-center-site' database 'db' to file /home/deepak/backups/rcs-db-20261219-2302.sql.gz in gzip format.
+-rw-r--r-- 1 deepak deepak  606K Dec 19 23:02 rcs-db-20261219-2302.sql.gz
+-rw-r--r-- 1 deepak deepak 1016K Dec 19 23:02 rcs-files-20261219-2302.tar.gz
+
+=== 2. Make a test change ===
+Created node 29
+1 test node(s)
+
+=== 3. Restore the backup ===
+[32mSuccessfully imported database 'db' for research-center-site[0m
+ [success] Cache rebuild complete.
+
+=== 4. Verify: test change gone, site up ===
+0 test node(s)
+Home: HTTP 200
+
+=== 5. XSS test: script tag in search keywords ===
+Payload: "><script>alert(1)</script>
+Raw <script>alert(1) in page (must be 0): 0
+How the input appears in the page (escaped):
+value="&quot;&gt;&lt;script&gt;alert(1)&lt;/script&gt;"
