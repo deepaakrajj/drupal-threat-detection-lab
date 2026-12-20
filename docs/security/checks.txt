@@ -1,0 +1,50 @@
+Security checks, December 19, 2026 23:00
+
+=== 1. Composer audit (known vulnerable PHP packages) ===
+Found 1 security vulnerability advisory affecting 1 package:
++-------------------+----------------------------------------------------------------------------------+
+| Package           | guzzlehttp/guzzle                                                                |
+| Severity          | high                                                                             |
+| Advisory ID       | PKSA-m2sm-vwsc-j9wy                                                              |
+| CVE               | NO CVE                                                                           |
+| Title             | Proxy request header used as the HTTP proxy on CLI application servers in        |
+|                   | guzzlehttp/guzzle                                                                |
+| URL               | https://github.com/guzzle/guzzle/security/advisories/GHSA-jxpx-53gf-mvvw         |
+| Affected versions | >=7.0.0,<7.19.1|>=8.0.0,<8.8.1                                                   |
+| Reported at       | 2026-12-17T00:48:11+00:00                                                        |
++-------------------+----------------------------------------------------------------------------------+
+[31mComposer [audit] failed, composer command failed: exit status 1. stderr=[0m
+
+=== 2. Drupal security advisories (core and modules) ===
+
+In Application.php line 271:
+                                                                                                                                          
+  pm:security has been removed. Please use `composer audit` command. See https://www.drupal.org/project/project_composer/issues/3301876.  
+                                                                                                                                          
+
+[31mFailed to run drush pm:security: exit status 1[0m
+
+=== 3. Secrets scan of the full Git history (gitleaks) ===
+[90m6:00AM[0m [32mINF[0m [1m43 commits scanned.[0m
+[90m6:00AM[0m [32mINF[0m [1mscanned ~33765725 bytes (33.77 MB) in 595ms[0m
+[90m6:00AM[0m [32mINF[0m [1mno leaks found[0m
+
+=== 4. Who can use which text format (Full HTML must be admin only: XSS risk) ===
+anonymous       use text format restricted_html
+authenticated   use text format basic_html
+content_editor  use text format basic_html
+administrator   (admin: all formats)
+
+=== 5. Login brute-force protection (flood control) ===
+_core:
+  default_config_hash: UYfMzeP1S8jKm9PSvxf7nQNe8DsNS-3bc2WSNNXBQWs
+uid_only: false
+ip_limit: 50
+ip_window: 3600
+user_limit: 5
+user_window: 21600
+
+
+=== After patch: composer audit ===
+No security vulnerability advisories found.
+versions : * 8.8.1
