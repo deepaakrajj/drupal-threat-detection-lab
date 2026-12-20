@@ -415,3 +415,83 @@ html.is-fixed, body.is-fixed { overflow: auto !important; position: static !impo
 .site-footer .region { width: 100%; max-width: none !important; margin: 0 !important; }
 .de-footer__links a { text-decoration: none !important; background-image: none !important; }
 .de-footer__links a:hover { text-decoration: underline !important; text-underline-offset: 4px; }
+
+/* ===== 6d: inner pages ===== */
+/* Photo banner (default: solar farm) */
+body:not(.path-frontpage) .block-page-title-block {
+  min-height: 46vh; display: flex; flex-direction: column; justify-content: flex-end;
+  background: linear-gradient(180deg, rgba(11,11,12,0.45) 0%, rgba(11,11,12,0.72) 60%, #0b0b0c 100%),
+              url(../images/solar.jpg) center / cover no-repeat !important;
+}
+body.path-people .block-page-title-block, body.page-node-type-person .block-page-title-block {
+  background: linear-gradient(180deg, rgba(11,11,12,0.45) 0%, rgba(11,11,12,0.72) 60%, #0b0b0c 100%),
+              url(../images/hero.jpg) center / cover no-repeat !important;
+}
+body.path-updates .block-page-title-block, body.page-node-type-update .block-page-title-block {
+  background: linear-gradient(180deg, rgba(11,11,12,0.45) 0%, rgba(11,11,12,0.72) 60%, #0b0b0c 100%),
+              url(../images/policy.jpg) center / cover no-repeat !important;
+}
+body.path-lectures .block-page-title-block, body.page-node-type-lecture .block-page-title-block {
+  background: linear-gradient(180deg, rgba(11,11,12,0.5) 0%, rgba(11,11,12,0.78) 60%, #0b0b0c 100%),
+              url(../images/electrolysis.jpg) center / cover no-repeat !important;
+}
+
+/* Small label above the title */
+body:not(.path-frontpage) .block-page-title-block::before {
+  content: "Desert Clean Energy Research Center";
+  width: 100%; max-width: 1200px; margin: 0 auto 0.75rem;
+  color: var(--de-accent); font: 600 0.85rem var(--de-display); letter-spacing: 0.18em; text-transform: uppercase;
+}
+body.path-people .block-page-title-block::before { content: "Our team"; }
+body.page-node-type-person .block-page-title-block::before { content: "Researcher"; }
+body.path-updates .block-page-title-block::before { content: "News"; }
+body.page-node-type-update .block-page-title-block::before { content: "Update"; }
+body.path-lectures .block-page-title-block::before { content: "Lecture series"; }
+body.page-node-type-lecture .block-page-title-block::before { content: "Lecture"; }
+
+/* Short orange bar under the title */
+body:not(.path-frontpage) .block-page-title-block::after {
+  content: ""; width: 100%; max-width: 1200px; margin: 1.5rem auto 0; height: 3px;
+  background: linear-gradient(90deg, var(--de-accent) 0 120px, transparent 120px);
+}
+
+/* Sharp cards + tag chips on listing pages */
+.view-people .views-row, .view-updates .views-row, .view-lectures .views-row { border-radius: 2px !important; }
+.view-updates .views-row, .view-lectures .views-row { position: relative; padding-top: 3rem; }
+.view-updates .views-row::before, .view-lectures .views-row::before {
+  content: "UPDATE"; position: absolute; top: 1.25rem; left: 1.75rem;
+  background: var(--de-accent); color: #0b0b0c; padding: 0.2rem 0.5rem;
+  font: 700 0.7rem var(--font-sans); letter-spacing: 0.12em;
+}
+.view-lectures .views-row::before { content: "LECTURE"; }
+
+/* Full pages: readable width, clean field labels */
+.node__content { max-width: 52rem; }
+.field--label-inline .field__label, .field--label-inline .field__item { display: inline; }
+.field--label-inline .field__label::after { content: ": "; }
+.node__content .field { margin-bottom: 1rem; }
+.node__content img { border-radius: 2px; }
+
+/* Banner title aligns left with its label and bar */
+body:not(.path-frontpage) .block-page-title-block .page-title { width: 100%; text-align: left; }
+
+/* Compact breadcrumb strip, no empty band above the banner */
+.main-content, .layout-main-wrapper { padding-top: 0 !important; margin-top: 0 !important; }
+.region--breadcrumb { padding: 0.75rem 0 !important; margin: 0 !important; min-height: 0 !important; }
+.region--breadcrumb .breadcrumb, .region--breadcrumb nav, .region--breadcrumb ol { margin: 0 !important; padding: 0 !important; }
+.region--content-above { margin: 0 !important; padding: 0 !important; }
+
+/* Shorter header */
+.site-header__inner, .site-header__inner__container, .site-branding, .site-branding__inner,
+.site-header .region, .header-nav { min-height: 0 !important; height: auto !important; }
+.site-header__inner { padding-block: 0 !important; }
+.site-header__inner__container { padding-block: 1rem !important; }
+
+/* Footer: escape Olivero's grid so it is full width and centered */
+.region--footer-bottom.grid-full, .region--footer-top.grid-full { display: block !important; }
+.region--footer-bottom > *, .region--footer-top > * { grid-column: 1 / -1 !important; margin-inline: 0 !important; }
+.site-footer__inner.container { max-width: 1200px !important; margin-inline: auto !important; padding-inline: 24px !important; }
+
+/* Space between main menu and account menu */
+.region--secondary-menu, .secondary-nav { margin-inline-start: 1.5rem !important; padding-inline-start: 1.5rem !important; border-inline-start: 1px solid var(--de-line) !important; }
+.secondary-nav::before { display: none !important; }
