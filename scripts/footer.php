@@ -21,7 +21,9 @@ $html = <<<'HTML'
 HTML;
 
 $existing = \Drupal::entityTypeManager()->getStorage('block_content')->loadByProperties(['info' => 'Site footer']);
-$bc = $existing ? reset($existing) : BlockContent::create(['type' => 'basic', 'info' => 'Site footer']);
+$placed = \Drupal\block\Entity\Block::load('desert_energy_site_footer');
+$wantUuid = $placed ? substr($placed->getPluginId(), strlen('block_content:')) : NULL;
+$bc = $existing ? reset($existing) : BlockContent::create(['type' => 'basic', 'info' => 'Site footer'] + ($wantUuid ? ['uuid' => $wantUuid] : []));
 $bc->set('body', ['value' => $html, 'format' => 'full_html']);
 $bc->save();
 echo "Footer content saved\n";

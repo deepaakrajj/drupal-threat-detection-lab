@@ -42,7 +42,9 @@ $html = <<<'HTML'
 </div>
 HTML;
 $found = \Drupal::entityTypeManager()->getStorage('block_content')->loadByProperties(['info' => 'Contact info']);
-$bc = $found ? reset($found) : BlockContent::create(['type' => 'basic', 'info' => 'Contact info']);
+$placed = \Drupal\block\Entity\Block::load('desert_energy_contact_info');
+$wantUuid = $placed ? substr($placed->getPluginId(), strlen('block_content:')) : NULL;
+$bc = $found ? reset($found) : BlockContent::create(['type' => 'basic', 'info' => 'Contact info'] + ($wantUuid ? ['uuid' => $wantUuid] : []));
 $bc->set('body', ['value' => $html, 'format' => 'full_html']);
 $bc->save();
 if (!Block::load('desert_energy_contact_info')) {
