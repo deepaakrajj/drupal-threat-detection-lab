@@ -5,7 +5,7 @@ All notable changes to this site. Newest first. Times are local (Arizona).
 ## 2026-12-20: Maintenance round
 
 ### Checked
-- Drupal updates (12:10 AM): core 11.5.1 is current for the 11.x line; no minor or patch updates pending. `composer audit`: no advisories.
+- Drupal updates (12:08 AM): core 11.5.1 is current for the 11.x line; no minor or patch updates pending. `composer audit`: no advisories.
 
 ### Content audit and fix
 - Added `scripts/content-audit.php`: a read-only check for content with missing fields, plus whether the counts on Home ("11 researchers · 4 research areas · 5 lectures") still match the site.
