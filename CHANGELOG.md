@@ -13,6 +13,9 @@ All notable changes to this site. Newest first. Times are local (Arizona).
 - **Fixed:** lecture pages now say "Recording: not available yet" (theme hook in `desert_energy.theme`), and the Lectures list shows "Recording coming soon". No placeholder or fake links were added.
 - Recordings are optional, so the audit now reports them as information. Re-run result: **0 issues**; Home counts match (11 · 4 · 5).
 
+### Verified
+- Fresh-clone test (12:41 AM): cloned the repo into a new DDEV project and ran `scripts/install.sh`. No warnings; 9 key pages returned HTTP 200; 7 menu links, 4 research panels, people listed on area pages, 0 broken blocks, security headers present. Test project deleted afterward.
+
 ## 2026-12-19: Build day
 
 ### Content
