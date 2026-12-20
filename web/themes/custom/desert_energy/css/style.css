@@ -408,3 +408,10 @@ html.is-fixed, body.is-fixed { overflow: auto !important; position: static !impo
 /* Remove empty gap before footer */
 #block-desert-energy-latest-updates { padding-bottom: 3rem; }
 .path-frontpage .main-content__container, .path-frontpage .region--content { padding-bottom: 0 !important; margin-bottom: 0 !important; }
+
+/* Footer: full width, centered, clean links */
+.site-footer { margin-inline-start: 0 !important; padding-inline: 0 !important; width: 100% !important; grid-column: 1 / -1 !important; }
+.site-footer__inner { max-width: 1200px !important; margin-inline: auto !important; padding-inline: 24px !important; display: block !important; }
+.site-footer .region { width: 100%; max-width: none !important; margin: 0 !important; }
+.de-footer__links a { text-decoration: none !important; background-image: none !important; }
+.de-footer__links a:hover { text-decoration: underline !important; text-underline-offset: 4px; }
