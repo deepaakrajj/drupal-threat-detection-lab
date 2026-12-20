@@ -77,3 +77,38 @@ Screenshots: `docs/accessibility/after/`
 - Not tested with a screen reader.
 - Tested in one browser (Brave) at one size (desktop, 100% zoom).
 - The Research page will be rewritten in Step 8 and needs to be retested after.
+
+---
+
+## Retest after redesign (December 19, 2026)
+
+After the dark sub-theme redesign, I retested 10 pages with WAVE as an anonymous visitor.
+
+| # | Page | Errors | Contrast | Alerts (before fix) | Alerts (after fix) |
+|---|---|---|---|---|---|
+| 1 | Home | 0 | 0 | 3 | 3 |
+| 2 | Research | 0 | 0 | 4 | 3 |
+| 3 | Research area (Electrolysis) | 0 | 0 | 5 | 3 |
+| 4 | People | 0 | 0 | 3 | 3 |
+| 5 | Person page | 0 | 0 | 3 | 3 |
+| 6 | Updates | 0 | 0 | 3 | 3 |
+| 7 | Update page | 0 | 0 | 3 | 3 |
+| 8 | Lectures | 0 | 0 | 3 | 3 |
+| 9 | Lecture page | 0 | 0 | 3 | 3 |
+| 10 | Contact | 0 | 0 | 3 | 3 |
+
+**Fixes made**
+- Research: added an h2 above the area tiles (fixed a skipped heading level).
+- Research area pages: person-card photos no longer link (removed redundant links and extra tab stops).
+
+**Alerts kept, with reasons**
+- Redundant link: the site name and the Home menu item both go to the front page. Standard pattern.
+- Noscript element: added by Drupal core as a fallback.
+
+**Accessibility features in the redesign**
+- Hero animation has a Pause button (WCAG 2.2.2) and stops for users who set reduced motion.
+- Scroll-reveal text stays visible if JavaScript is off.
+- Visible orange focus outline on all links and buttons; skip link to main content.
+- WAVE cannot measure contrast for text over photos, so every photo has a dark overlay. Text over photos was checked by eye.
+
+Screenshots: `docs/accessibility/after-redesign/`

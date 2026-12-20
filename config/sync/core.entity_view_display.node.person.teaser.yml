@@ -13,6 +13,7 @@ dependencies:
     - node.type.person
   module:
     - image
+    - user
 id: node.person.teaser
 targetEntityType: node
 bundle: person
@@ -22,7 +23,7 @@ content:
     type: image
     label: hidden
     settings:
-      image_link: content
+      image_link: ''
       image_style: medium
       image_loading:
         attribute: lazy

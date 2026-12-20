@@ -75,7 +75,7 @@ foreach ($areas as $name => $html) {
 $path = \Drupal::service('path_alias.manager')->getPathByAlias('/research');
 if (preg_match('#^/node/(\d+)$#', $path, $m) && ($n = Node::load($m[1]))) {
   $html = '<p class="lead">Our center studies clean hydrogen in four connected areas: how to make it, how to power it with desert sun, how to store it, and what it costs.</p>'
-    . '<div class="tiles">'
+    . '<h2>Our four research areas</h2><div class="tiles">'
     . '<a class="tile" href="/research/electrolysis"><h3>Electrolysis</h3><p>Splitting water with electricity. Four main electrolyzer types.</p></a>'
     . '<a class="tile" href="/research/solar-integration"><h3>Solar Integration</h3><p>Running electrolyzers on sunlight that changes all day.</p></a>'
     . '<a class="tile" href="/research/hydrogen-storage"><h3>Hydrogen Storage</h3><p>Tanks, liquid, underground, and materials.</p></a>'

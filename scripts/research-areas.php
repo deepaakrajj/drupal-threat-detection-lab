@@ -25,7 +25,7 @@ $repo = \Drupal::service('entity_display.repository');
 $teaser = $repo->getViewDisplay('node', 'person', 'teaser');
 $teaser->setStatus(TRUE);
 foreach (array_keys($teaser->getComponents()) as $f) { $teaser->removeComponent($f); }
-$teaser->setComponent('field_photo', ['type' => 'image', 'label' => 'hidden', 'settings' => ['image_style' => 'medium', 'image_link' => 'content'], 'weight' => 0]);
+$teaser->setComponent('field_photo', ['type' => 'image', 'label' => 'hidden', 'settings' => ['image_style' => 'medium', 'image_link' => ''], 'weight' => 0]);
 $teaser->setComponent('field_role', ['type' => 'string', 'label' => 'hidden', 'weight' => 1]);
 $teaser->save();
 echo "Person card view ready\n";
