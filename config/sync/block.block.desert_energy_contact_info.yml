@@ -1,0 +1,28 @@
+uuid: 484a8867-6bff-48dd-995d-e4cd20fa4024
+langcode: en
+status: true
+dependencies:
+  content:
+    - 'block_content:basic:6e71b5cc-122b-4e56-b911-6f8917a5d416'
+  module:
+    - block_content
+    - system
+  theme:
+    - desert_energy
+id: desert_energy_contact_info
+theme: desert_energy
+region: content_below
+weight: 0
+provider: null
+plugin: 'block_content:6e71b5cc-122b-4e56-b911-6f8917a5d416'
+settings:
+  id: 'block_content:6e71b5cc-122b-4e56-b911-6f8917a5d416'
+  label: 'Contact info'
+  label_display: '0'
+  provider: block_content
+  view_mode: full
+visibility:
+  request_path:
+    id: request_path
+    negate: false
+    pages: /contact

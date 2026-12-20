@@ -537,3 +537,13 @@ html, body { overflow-x: clip; }
 
 /* Breadcrumb only ever shows "Home" on this flat site, so hide it */
 .region--breadcrumb { display: none !important; }
+
+/* ===== Contact page ===== */
+.contact-message-form, .contact-form { max-width: 40rem; margin-inline: auto; }
+.form-item__label, .form-item label, legend { color: var(--de-text) !important; }
+.form-item__description, .description { color: var(--de-muted) !important; }
+.region--content-below { max-width: 1200px; margin-inline: auto; padding: 2rem 24px 4rem; }
+.contact-info { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 16px; }
+.contact-info > div { background: var(--de-surface); border: 1px solid var(--de-line); border-radius: 2px; padding: 1.5rem; }
+.contact-info p { margin: 0; color: var(--de-muted); }
+.contact-info a { color: var(--de-accent) !important; }
