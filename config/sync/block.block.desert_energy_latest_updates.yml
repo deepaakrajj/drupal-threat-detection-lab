@@ -1,0 +1,29 @@
+uuid: a57de940-8983-47cc-8a22-e54aa782ee59
+langcode: en
+status: true
+dependencies:
+  config:
+    - views.view.updates
+  module:
+    - system
+    - views
+  theme:
+    - desert_energy
+id: desert_energy_latest_updates
+theme: desert_energy
+region: content
+weight: 50
+provider: null
+plugin: 'views_block:updates-latest_updates'
+settings:
+  id: 'views_block:updates-latest_updates'
+  label: 'Latest updates'
+  label_display: visible
+  provider: views
+  views_label: ''
+  items_per_page: null
+visibility:
+  request_path:
+    id: request_path
+    negate: false
+    pages: '<front>'

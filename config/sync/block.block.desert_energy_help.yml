@@ -1,0 +1,22 @@
+uuid: 11d45458-2d9d-46ac-b024-d9ae98b51b0f
+langcode: en
+status: true
+dependencies:
+  module:
+    - help
+  theme:
+    - desert_energy
+_core:
+  default_config_hash: VfPFqqxfkomud5CO8DUijw85QIl9GIxh_nIxLOYESxg
+id: desert_energy_help
+theme: desert_energy
+region: content_above
+weight: 0
+provider: null
+plugin: help_block
+settings:
+  id: help_block
+  label: Help
+  label_display: '0'
+  provider: help
+visibility: {  }

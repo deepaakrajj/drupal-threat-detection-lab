@@ -300,6 +300,41 @@ display:
       tags:
         - 'config:field.storage.node.field_date'
         - 'config:field.storage.node.field_summary'
+  latest_updates:
+    id: latest_updates
+    display_title: 'Latest updates'
+    display_plugin: block
+    position: 2
+    display_options:
+      title: 'Latest updates'
+      pager:
+        type: some
+        options:
+          offset: 0
+          items_per_page: 3
+      defaults:
+        title: false
+        pager: false
+        use_more: false
+        use_more_always: false
+        use_more_text: false
+        link_display: false
+      use_more: true
+      use_more_always: true
+      use_more_text: 'All updates'
+      link_display: page_1
+      display_extenders: {  }
+      block_description: 'Latest updates (3)'
+    cache_metadata:
+      max-age: -1
+      contexts:
+        - 'languages:language_content'
+        - 'languages:language_interface'
+        - 'user.node_grants:view'
+        - user.permissions
+      tags:
+        - 'config:field.storage.node.field_date'
+        - 'config:field.storage.node.field_summary'
   page_1:
     id: page_1
     display_title: Page

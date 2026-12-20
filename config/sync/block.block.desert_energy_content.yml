@@ -1,0 +1,22 @@
+uuid: ef86f774-0bf4-4b17-aadc-3cfad151d677
+langcode: en
+status: true
+dependencies:
+  module:
+    - system
+  theme:
+    - desert_energy
+_core:
+  default_config_hash: erQSEZF2XUjNmgTl0uNRBzmg18ZGXwUcw2FhApoeuHk
+id: desert_energy_content
+theme: desert_energy
+region: content
+weight: 0
+provider: null
+plugin: system_main_block
+settings:
+  id: system_main_block
+  label: 'Main page content'
+  label_display: '0'
+  provider: system
+visibility: {  }

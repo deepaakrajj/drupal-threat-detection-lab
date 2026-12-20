@@ -43,4 +43,5 @@ module:
 theme:
   default_admin: 0
   olivero: 0
+  desert_energy: 0
 profile: standard

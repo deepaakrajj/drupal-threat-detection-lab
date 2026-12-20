@@ -1,0 +1,20 @@
+uuid: dd27dbf1-d10e-468b-8e8f-0889ad7e1954
+langcode: en
+status: true
+dependencies:
+  theme:
+    - desert_energy
+_core:
+  default_config_hash: Q9_2whdOj1YIomfvsIfopROW4FT_X5pY0DjdOiOaQ5U
+id: desert_energy_primary_admin_actions
+theme: desert_energy
+region: highlighted
+weight: -5
+provider: null
+plugin: local_actions_block
+settings:
+  id: local_actions_block
+  label: 'Primary admin actions'
+  label_display: '0'
+  provider: core
+visibility: {  }

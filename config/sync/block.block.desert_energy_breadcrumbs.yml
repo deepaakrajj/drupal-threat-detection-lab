@@ -1,0 +1,22 @@
+uuid: e23a7e1a-ab1f-4e79-ae1a-0fb00c7013b2
+langcode: en
+status: true
+dependencies:
+  module:
+    - system
+  theme:
+    - desert_energy
+_core:
+  default_config_hash: VhBzWb7lMRtIOg9G7VSw_0uopi-7zXeHq4vXqqV1HFE
+id: desert_energy_breadcrumbs
+theme: desert_energy
+region: breadcrumb
+weight: 0
+provider: null
+plugin: system_breadcrumb_block
+settings:
+  id: system_breadcrumb_block
+  label: Breadcrumbs
+  label_display: '0'
+  provider: system
+visibility: {  }

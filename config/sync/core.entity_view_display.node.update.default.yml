@@ -26,13 +26,13 @@ content:
     weight: 103
     region: content
   field_date:
-    type: datetime_default
-    label: above
+    type: datetime_custom
+    label: hidden
     settings:
       timezone_override: ''
-      format_type: medium
+      date_format: 'F j, Y'
     third_party_settings: {  }
-    weight: 101
+    weight: 107
     region: content
   field_image:
     type: image
