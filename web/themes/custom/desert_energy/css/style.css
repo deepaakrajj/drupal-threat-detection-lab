@@ -547,3 +547,44 @@ html, body { overflow-x: clip; }
 .contact-info > div { background: var(--de-surface); border: 1px solid var(--de-line); border-radius: 2px; padding: 1.5rem; }
 .contact-info p { margin: 0; color: var(--de-muted); }
 .contact-info a { color: var(--de-accent) !important; }
+
+/* ===== Research area (taxonomy term) pages ===== */
+body.path-taxonomy .block-page-title-block::before { content: "Research area"; }
+.view-taxonomy-term { max-width: 1200px; margin-inline: auto; padding: 0 24px 4rem; }
+.view-taxonomy-term .view-header { max-width: 48rem; margin-bottom: 3rem; font-size: 1.15rem; }
+.view-taxonomy-term .view-content { display: grid; grid-template-columns: repeat(auto-fill, minmax(230px, 1fr)); gap: 16px; }
+.view-taxonomy-term .view-content::before {
+  content: "People in this area"; grid-column: 1 / -1; margin-bottom: 0.5rem;
+  font: 700 1.8rem var(--de-display); text-transform: uppercase; color: var(--de-accent);
+}
+.view-taxonomy-term .node--view-mode-teaser {
+  background: var(--de-surface); border: 1px solid var(--de-line); border-radius: 2px;
+  padding: 1.75rem; text-align: center; transition: transform 0.25s ease, border-color 0.25s ease;
+}
+.view-taxonomy-term .node--view-mode-teaser:hover { transform: translateY(-4px); border-color: var(--de-accent); }
+.view-taxonomy-term .node--view-mode-teaser img {
+  width: 112px; height: 112px; border-radius: 50%; object-fit: cover; margin: 0 auto 1rem; border: 3px solid var(--de-accent);
+}
+.view-taxonomy-term .node__title { font-size: 1.2rem; margin: 0 0 0.25rem; }
+.view-taxonomy-term .node__title a { color: var(--de-text) !important; text-decoration: none; }
+.view-taxonomy-term .node__meta, .view-taxonomy-term .node__links { display: none; }
+.view-taxonomy-term .field--name-field-role { color: var(--de-muted); }
+
+/* Hide RSS feed links (raw XML is not useful to visitors) */
+.feed-icons, .feed-icon, a.feed-icon { display: none !important; }
+
+/* Compact person cards: photo, name, role, centered */
+.view-taxonomy-term .node--view-mode-teaser {
+  display: flex !important; flex-direction: column; align-items: center; gap: 0.4rem;
+  padding: 1.75rem 1.25rem !important; margin: 0 !important;
+}
+.view-taxonomy-term .node--view-mode-teaser > header,
+.view-taxonomy-term .node--view-mode-teaser .node__content { display: contents !important; }
+.view-taxonomy-term .field--name-field-photo { order: 0; margin: 0 !important; }
+.view-taxonomy-term .node__title { order: 1; text-align: center; margin: 0.5rem 0 0 !important; }
+.view-taxonomy-term .field--name-field-role { order: 2; margin: 0 !important; text-align: center; }
+.view-taxonomy-term .node--view-mode-teaser::before,
+.view-taxonomy-term .node--view-mode-teaser::after,
+.view-taxonomy-term .node__content::after,
+.view-taxonomy-term .node__title::after { display: none !important; content: none !important; }
+.view-taxonomy-term .node--view-mode-teaser img { margin: 0 !important; }
