@@ -1,0 +1,23 @@
+uuid: d28e51aa-61d3-4a30-85cf-b1ffbc1ae72d
+langcode: en
+status: true
+dependencies:
+  content:
+    - 'block_content:basic:606aae98-72e3-4087-b2bf-cdcd6fc0f2eb'
+  module:
+    - block_content
+  theme:
+    - desert_energy
+id: desert_energy_site_footer
+theme: desert_energy
+region: footer_bottom
+weight: 0
+provider: null
+plugin: 'block_content:606aae98-72e3-4087-b2bf-cdcd6fc0f2eb'
+settings:
+  id: 'block_content:606aae98-72e3-4087-b2bf-cdcd6fc0f2eb'
+  label: 'Site footer'
+  label_display: '0'
+  provider: block_content
+  view_mode: full
+visibility: {  }
