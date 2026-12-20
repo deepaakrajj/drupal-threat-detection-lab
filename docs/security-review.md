@@ -69,8 +69,8 @@ Exported the database (606 KB) and uploaded files (1 MB), created a test node, r
 
 ## Regression check after adding CSP
 
-- [ ] No "Refused to…" CSP errors in the browser console on Home, Research, People, Search, Contact
-- [ ] Logged-in editor can edit and save content
+- [x] No "Refused to…" CSP errors in the browser console on Home, Research, People, Search, Contact
+- [x] Logged-in editor can edit and save content
 
 ## Next steps (production)
 
