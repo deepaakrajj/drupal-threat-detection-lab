@@ -1,0 +1,47 @@
+<?php
+
+/**
+ * @file
+ * Desert Energy theme hooks.
+ */
+
+use Drupal\node\NodeInterface;
+
+/**
+ * Implements hook_page_attachments_alter().
+ *
+ * Adds a meta description: site summary on the front page, the node's
+ * summary field when it has one, otherwise the start of its body text.
+ */
+function desert_energy_page_attachments_alter(array &$attachments) {
+  $description = 'Desert Clean Energy Research Center is a fictional practice site about clean hydrogen research: electrolysis, solar integration, hydrogen storage, and policy.';
+  $is_front = \Drupal::service('path.matcher')->isFrontPage();
+  $node = \Drupal::routeMatch()->getParameter('node');
+  if (!$is_front && $node instanceof NodeInterface) {
+    if ($node->hasField('field_summary') && !$node->get('field_summary')->isEmpty()) {
+      $description = $node->get('field_summary')->value;
+    }
+    elseif ($node->hasField('field_body') && !$node->get('field_body')->isEmpty()) {
+      $description = mb_substr(strip_tags($node->get('field_body')->value), 0, 155);
+    }
+  }
+  $description = trim(preg_replace('/\s+/', ' ', $description));
+  $attachments['#attached']['html_head'][] = [
+    ['#tag' => 'meta', '#attributes' => ['name' => 'description', 'content' => $description]],
+    'description',
+  ];
+}
+
+/**
+ * Implements hook_page_attachments().
+ *
+ * Preloads the hero photo on the front page so it starts loading early.
+ */
+function desert_energy_page_attachments(array &$attachments) {
+  if (\Drupal::service('path.matcher')->isFrontPage()) {
+    $attachments['#attached']['html_head'][] = [
+      ['#tag' => 'link', '#attributes' => ['rel' => 'preload', 'as' => 'image', 'href' => '/themes/custom/desert_energy/images/hero.webp', 'type' => 'image/webp', 'fetchpriority' => 'high']],
+      'desert_energy_hero_preload',
+    ];
+  }
+}
