@@ -1,0 +1,45 @@
+uuid: 3a2fd592-281a-48e6-befe-3f031d3d875d
+langcode: en
+status: true
+dependencies:
+  config:
+    - core.entity_view_mode.node.teaser
+    - field.field.node.person.field_body
+    - field.field.node.person.field_institution
+    - field.field.node.person.field_photo
+    - field.field.node.person.field_research_area
+    - field.field.node.person.field_role
+    - image.style.medium
+    - node.type.person
+  module:
+    - image
+id: node.person.teaser
+targetEntityType: node
+bundle: person
+mode: teaser
+content:
+  field_photo:
+    type: image
+    label: hidden
+    settings:
+      image_link: content
+      image_style: medium
+      image_loading:
+        attribute: lazy
+    third_party_settings: {  }
+    weight: 0
+    region: content
+  field_role:
+    type: string
+    label: hidden
+    settings:
+      link_to_entity: false
+      link_rel: canonical
+    third_party_settings: {  }
+    weight: 1
+    region: content
+hidden:
+  field_body: true
+  field_institution: true
+  field_research_area: true
+  links: true

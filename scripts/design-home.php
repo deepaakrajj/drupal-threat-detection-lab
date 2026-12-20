@@ -45,7 +45,7 @@ $html = <<<'HTML'
     <p class="kicker">Research area 01</p>
     <h2 id="area-1">Electrolysis</h2>
     <p>Electrolysis uses electricity to split water into hydrogen and oxygen. Our team tests catalysts and membranes that could make electrolyzers cheaper and longer lasting.</p>
-    <a class="btn btn--primary" href="/research">Learn more<span class="visually-hidden"> about electrolysis</span></a>
+    <a class="btn btn--primary" href="/research/electrolysis">Learn more<span class="visually-hidden"> about electrolysis</span></a>
   </div>
 </section>
 
@@ -55,7 +55,7 @@ $html = <<<'HTML'
     <p class="kicker">Research area 02</p>
     <h2 id="area-2">Solar Integration</h2>
     <p>Desert sun is strong, but it rises and falls every day. We study how solar power and electrolyzers can run together as sunlight changes.</p>
-    <a class="btn btn--primary" href="/research">Learn more<span class="visually-hidden"> about solar integration</span></a>
+    <a class="btn btn--primary" href="/research/solar-integration">Learn more<span class="visually-hidden"> about solar integration</span></a>
   </div>
 </section>
 
@@ -65,7 +65,7 @@ $html = <<<'HTML'
     <p class="kicker">Research area 03</p>
     <h2 id="area-3">Hydrogen Storage</h2>
     <p>Hydrogen is light and hard to hold. We compare tanks, materials, and underground options for keeping it safe until it is needed.</p>
-    <a class="btn btn--primary" href="/research">Learn more<span class="visually-hidden"> about hydrogen storage</span></a>
+    <a class="btn btn--primary" href="/research/hydrogen-storage">Learn more<span class="visually-hidden"> about hydrogen storage</span></a>
   </div>
 </section>
 
@@ -75,7 +75,7 @@ $html = <<<'HTML'
     <p class="kicker">Research area 04</p>
     <h2 id="area-4">Policy and Economics</h2>
     <p>A new fuel needs clear rules and honest costs. We track incentives, prices, and grid needs so decisions rest on evidence.</p>
-    <a class="btn btn--primary" href="/research">Learn more<span class="visually-hidden"> about policy and economics</span></a>
+    <a class="btn btn--primary" href="/research/policy-economics">Learn more<span class="visually-hidden"> about policy and economics</span></a>
   </div>
 </section>
 

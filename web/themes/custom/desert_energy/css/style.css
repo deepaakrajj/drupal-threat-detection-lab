@@ -588,3 +588,26 @@ body.path-taxonomy .block-page-title-block::before { content: "Research area"; }
 .view-taxonomy-term .node__content::after,
 .view-taxonomy-term .node__title::after { display: none !important; content: none !important; }
 .view-taxonomy-term .node--view-mode-teaser img { margin: 0 !important; }
+
+/* ===== Research content ===== */
+.text-content .lead, .view-header .lead { font-size: 1.3rem; color: var(--de-text); max-width: 46rem; }
+.text-content h2, .view-taxonomy-term .view-header h2 { font-size: clamp(1.6rem, 3vw, 2.2rem); margin: 2.5rem 0 1rem; }
+.text-content ul li, .view-header ul li { margin-bottom: 0.6rem; }
+a.cite { color: var(--de-accent) !important; font-size: 0.8em; text-decoration: none; vertical-align: super; margin-left: 0.15em; }
+.fiction-note { margin-top: 3rem; color: var(--de-muted) !important; }
+.sources { margin-top: 1.5rem; padding-top: 1.5rem; border-top: 1px solid var(--de-line); font-size: 0.9rem; color: var(--de-muted); }
+.sources h2 { font-size: 1.2rem !important; margin: 0 0 1rem !important; color: var(--de-muted) !important; }
+.sources li { color: var(--de-muted); word-break: break-word; }
+.sources a { color: var(--de-accent) !important; }
+#block-desert-energy-content .tiles { margin-top: 2rem; }
+
+/* Page content: full column for tiles, narrow width only for reading text */
+.node--type-page .node__content, .node--type-page .text-content { max-width: none !important; }
+.node--type-page .text-content > p, .node--type-page .text-content > ul,
+.node--type-page .text-content > h2, .node--type-page .sources, .node--type-page .fiction-note { max-width: 48rem; }
+.tiles { grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)) !important; }
+.text-content a.tile { border-radius: 2px !important; }
+
+/* Footer strip: force the footer to start at the left edge */
+.site-footer { margin: 0 !important; left: 0 !important; inset-inline-start: 0 !important; transform: none !important; background: #070708 !important; background-image: none !important; }
+.site-footer::before { left: 0 !important; right: 0 !important; }
